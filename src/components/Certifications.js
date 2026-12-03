@@ -1,4 +1,3 @@
-import React from 'react';
 import '../App.css';
 import AwsCP from '../images/certifs/aws_cp.png'
 import AwsAICP from '../images/certifs/AwsAICP.jpg'

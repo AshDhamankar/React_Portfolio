@@ -9,7 +9,7 @@ function Hero() {
             <div className="row">
                 <div id="card" className="card text-center">
                     <div className="card-header">
-                        <div className="profile-img"></div>
+                        {/* <div className="profile-img"></div> */}
                         <div className="header-description">
                             <h1>Ashwini Dhamankar</h1>
                             <Typed className={"descriptionTyped"} strings={["Full Stack Developer", "Front End Developer", "Software Developer", " Generative AI Developer"]} typeSpeed={40} backSpeed={50}
