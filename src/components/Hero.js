@@ -33,7 +33,7 @@ function Hero() {
 <br/>I care about building software that is not only robust and accessible, but genuinely intuitive for the people who use it.
 <br/>Open to new opportunities. Feel free to reach out!
                     </p>
-                        <a href="https://drive.google.com/file/d/1wjp6rl34O9d407EZ75kpPbWzcywTF8xR/view?usp=drive_link" target="_blank" rel="noreferrer" id="download" className="btn  hero-btn">Download Resume</a>
+                        <a href="https://docs.google.com/document/d/1qyT2kOCqtxXhclYtwgDhW3iHw3HmC7S8Q5eLw0Wlkz0/edit?usp=drive_link" target="_blank" rel="noreferrer" id="download" className="btn  hero-btn">Download Resume</a>
                         <Link to="projects" spy={true} smooth={true} className="btn hero-btn">My Projects</Link>
                     </div>
                 </div>
